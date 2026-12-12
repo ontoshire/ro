@@ -5,7 +5,7 @@
 # it unchanged at publish time. Nothing here is a fork, and nothing here is
 # maintained by Ontoshire.
 #
-# Source:  http://purl.obolibrary.org/obo/ro.owl
+# Source:  https://purl.obolibrary.org/obo/ro.owl
 # Licence: CC0 1.0 — https://creativecommons.org/publicdomain/zero/1.0/
 
 @prefix dcat:    <http://www.w3.org/ns/dcat#> .
@@ -18,4 +18,4 @@
     dcterms:title "RO — OBO Relations Ontology" ;
     dcterms:identifier <http://purl.obolibrary.org/obo/ro.owl> ;
     dcterms:license <https://creativecommons.org/publicdomain/zero/1.0/> ;
-    dcat:distribution [ dcat:downloadURL <http://purl.obolibrary.org/obo/ro.owl> ] .
+    dcat:distribution [ dcat:downloadURL <https://purl.obolibrary.org/obo/ro.owl> ] .
